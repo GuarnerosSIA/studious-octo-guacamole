@@ -33,6 +33,7 @@ Record your plan here before editing code.
 - Presentation tier decision:
 - Logic tier decision:
 - Data tier decision:
+    Add the minimal Mongoose required fields and relationships, then verify data contracts and seed fixtures
 - Activity tracking approach:
 - Team management approach:
 - Leaderboard approach:
